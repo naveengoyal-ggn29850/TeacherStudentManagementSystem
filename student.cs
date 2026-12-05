@@ -2,6 +2,6 @@ class Student
 {
  public static void main()
 {
- Console.WriteLine("Hello World!")
+ Console.WriteLine("russia ukrain fight")
 }
 }
